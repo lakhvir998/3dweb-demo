@@ -1,0 +1,203 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="theme-color" content="#04060b" />
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 32 32%22%3E%3Ccircle cx=%2216%22 cy=%2216%22 r=%2213%22 fill=%22none%22 stroke=%22%233b82ff%22 stroke-width=%223%22/%3E%3Ccircle cx=%2216%22 cy=%2216%22 r=%225%22 fill=%22%23e2c296%22/%3E%3C/svg%3E" />
+  <title>3D Websites · Daap Company (concept demo)</title>
+  <meta name="description" content="Concept demo: immersive 3D and interactive websites for Daap Company's 3D Websites campaign." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Inter+Tight:wght@500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/src/style.css" />
+</head>
+<body>
+  <div id="loader" aria-hidden="true">
+    <div class="loader-inner">
+      <div class="loader-word">daap</div>
+      <div class="loader-bar"><i></i></div>
+      <div class="loader-pct">0%</div>
+    </div>
+  </div>
+
+  <canvas id="webgl" aria-hidden="true"></canvas>
+  <div class="vignette" aria-hidden="true"></div>
+  <div class="progress" aria-hidden="true"><i></i></div>
+
+  <header class="nav">
+    <a href="#hero" class="brand" data-scroll>
+      <span class="brand-word">daap</span>
+      <span class="brand-pill">3D Websites</span>
+    </a>
+    <nav class="nav-links">
+      <a href="#showreel" data-scroll>Showreel</a>
+      <a href="#work" data-scroll>Work</a>
+      <a href="#platforms" data-scroll>Platforms</a>
+      <a href="#packages" data-scroll>Packages</a>
+    </nav>
+    <a href="#contact" class="btn btn-sm btn-primary" data-scroll>Start a project</a>
+  </header>
+
+  <main>
+    <!-- HERO -->
+    <section id="hero" class="sec hero" data-stage="hero">
+      <div class="hero-inner">
+        <div class="eyebrow intro-el"><span class="dot"></span>3D &amp; Interactive Websites</div>
+        <h1 class="intro-el">Websites that<br /><span class="gold">move people.</span></h1>
+        <p class="lead intro-el">Add immersive 3D and interactive visuals to the website you already have, or launch a fully 3D experience that turns more visitors into customers.</p>
+        <div class="ctas intro-el">
+          <button class="btn btn-primary" data-play="showreel"><span class="play"></span>Watch the showreel</button>
+          <a href="#work" class="btn btn-ghost" data-scroll>Explore the work</a>
+        </div>
+      </div>
+      <div class="hero-meta intro-el">WordPress · Webflow · Wix · Shopify · Custom</div>
+      <div class="scroll-hint intro-el">Scroll to enter<i></i></div>
+    </section>
+
+    <!-- SHOWREEL / LAPTOP -->
+    <section id="showreel" class="sec sec-sticky" data-stage="showreel" style="--h: 230vh">
+      <div class="sticky">
+        <div class="wrap split">
+          <div class="copy" data-reveal>
+            <div class="kicker">01 · Upgrade what you have</div>
+            <h2>Your website,<br /><span class="blue">in a new dimension.</span></h2>
+            <p class="body">From a single 3D hero to a product customers can spin, explore and configure, we add depth and motion to the site you already run, without starting over.</p>
+            <ul class="ticks">
+              <li>3D hero scenes &amp; product viewers</li>
+              <li>Scroll-driven storytelling</li>
+              <li>Interactive effects that guide visitors to enquire</li>
+            </ul>
+            <button class="btn btn-ghost" data-play="showreel"><span class="play"></span>Play with sound</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- WORK / 3D GALLERY -->
+    <section id="work" class="sec sec-sticky" data-stage="work" style="--h: 340vh">
+      <div class="sticky sticky-work">
+        <div class="wrap work-head" data-reveal>
+          <div class="kicker">02 · The work</div>
+          <h2>Made to be <span class="gold">explored.</span></h2>
+          <div class="hint"><span>Drag or scroll to explore</span><span>Click a screen to watch</span></div>
+        </div>
+        <div class="work-caption" aria-live="polite">
+          <div class="cap-count"><b>01</b> / <span>06</span></div>
+          <div class="cap-title">—</div>
+          <div class="cap-tag">—</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- BEFORE / AFTER -->
+    <section id="compare" class="sec sec-compare" data-stage="compare" style="--h: 170vh">
+      <div class="wrap">
+        <div class="center-head" data-reveal>
+          <div class="kicker kicker-center">03 · Same site. New dimension.</div>
+          <h2>See the <span class="blue">upgrade.</span></h2>
+          <p class="body">Drag the slider to compare a standard website with the same brand rebuilt with interactive 3D.</p>
+        </div>
+        <div class="compare" data-reveal tabindex="0" role="slider" aria-label="Before and after comparison" aria-valuemin="0" aria-valuemax="100" aria-valuenow="50">
+          <video class="after" src="/media/noirline-after.mp4" poster="/media/noirline-after.jpg" muted loop playsinline preload="metadata"></video>
+          <img class="before" src="/media/noirline-before.jpg" alt="Standard flat version of the Noirline website" draggable="false" />
+          <span class="tag l">Before<span class="tag-x"> · Standard site</span></span>
+          <span class="tag r">After<span class="tag-x"> · Interactive 3D</span></span>
+          <div class="bar"></div>
+          <div class="knob"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 6l-6 6 6 6M15 6l6 6-6 6"/></svg></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PLATFORMS -->
+    <section id="platforms" class="sec sec-sticky" data-stage="platforms" style="--h: 200vh">
+      <div class="sticky">
+        <div class="wrap split">
+          <div class="copy" data-reveal>
+            <div class="kicker">04 · Works with your platform</div>
+            <h2>No rebuild<br /><span class="gold">required.</span></h2>
+            <p class="body">We integrate 3D and interactive visuals into WordPress, Webflow, Wix, Shopify, Squarespace, Framer and custom builds. Or we design a fully immersive site from scratch.</p>
+            <ol class="steps">
+              <li><b>Concept</b><span>Ideas &amp; motion direction</span></li>
+              <li><b>Prototype</b><span>A live 3D preview to review</span></li>
+              <li><b>Build</b><span>Optimised for every device</span></li>
+              <li><b>Launch</b><span>Integrated, tested, live</span></li>
+            </ol>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PACKAGES -->
+    <section id="packages" class="sec sec-packages" data-stage="packages" style="--h: 150vh">
+      <div class="wrap">
+        <div class="center-head" data-reveal>
+          <div class="kicker kicker-center">05 · Ways to start</div>
+          <h2>Start with a section.<br /><span class="blue">Or go all in.</span></h2>
+        </div>
+        <div class="packages">
+          <article class="pkg" data-reveal>
+            <div class="pkg-top">
+              <span class="pkg-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M12 2l9 5v10l-9 5-9-5V7z"/><path d="M12 22V12M21 7l-9 5-9-5"/></svg></span>
+              <h3>3D Section</h3>
+            </div>
+            <p>Add a standout 3D moment to the website you already have.</p>
+            <ul class="ticks">
+              <li>3D hero, product viewer or scroll animation</li>
+              <li>Drops into your existing platform</li>
+              <li>Mobile-optimised with smart fallbacks</li>
+              <li>Fast turnaround</li>
+            </ul>
+            <a href="#contact" class="btn btn-ghost" data-scroll>Get a quote</a>
+          </article>
+          <article class="pkg pkg-featured" data-reveal style="--d: .12s">
+            <div class="pkg-badge">Most immersive</div>
+            <div class="pkg-top">
+              <span class="pkg-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="12" cy="12" r="9"/><ellipse cx="12" cy="12" rx="9" ry="3.6"/><ellipse cx="12" cy="12" rx="3.6" ry="9"/></svg></span>
+              <h3>Full 3D Website</h3>
+            </div>
+            <p>An end-to-end website built around interactive 3D.</p>
+            <ul class="ticks">
+              <li>Custom 3D scenes &amp; page transitions</li>
+              <li>Scroll-driven storytelling</li>
+              <li>Easy-to-edit content (CMS)</li>
+              <li>Tuned for speed &amp; SEO</li>
+            </ul>
+            <a href="#contact" class="btn btn-primary" data-scroll>Get a quote</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact" class="sec contact" data-stage="contact">
+      <div class="contact-inner" data-reveal>
+        <h2 class="big">Upgrade your website.<br /><span class="gold">Elevate your brand.</span></h2>
+        <p class="lead">Tell us about your site and we’ll show you what’s possible in 3D.</p>
+        <div class="ctas">
+          <a class="btn btn-primary" href="https://www.daap.com.au/3dwebsites" target="_blank" rel="noopener">Start a project</a>
+          <button class="btn btn-ghost" data-play="brand"><span class="play"></span>Meet Daap</button>
+        </div>
+      </div>
+      <footer class="foot">
+        <span>Concept demo prepared for Daap Company</span>
+        <span>Real-time 3D · Three.js + WebGL</span>
+        <span>Videos © Daap Company</span>
+      </footer>
+    </section>
+  </main>
+
+  <div id="lightbox" role="dialog" aria-modal="true" aria-label="Video player">
+    <div class="lb-backdrop"></div>
+    <div class="lb-panel">
+      <div class="lb-head">
+        <div><div class="lb-tag"></div><div class="lb-title"></div></div>
+        <button class="lb-close" aria-label="Close video">✕</button>
+      </div>
+      <video class="lb-video" controls playsinline></video>
+    </div>
+  </div>
+
+  <script type="module" src="/src/main.js"></script>
+</body>
+</html>
